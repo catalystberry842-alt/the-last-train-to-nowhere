@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+preview_*.png
+qa_*.png
+poster.png
+soundtrack.wav
+the_last_train_to_nowhere.mp4
